@@ -8,6 +8,9 @@ import 'package:eid_nfc_example/src/widgets/mrz_scan_page.dart';
 import 'package:eid_nfc_example/src/widgets/nfc_mark.dart';
 import 'package:eid_nfc_example/src/widgets/phone_stage.dart';
 import 'package:eid_nfc_example/src/widgets/result_panels.dart';
+// Material moved to package:material_ui in Flutter 3.47, which that package
+// requires: the old library stays while Flutter 3.24 is supported.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 
 /// The phone, the key of the document, and the read.

@@ -1,3 +1,6 @@
+// Material moved to package:material_ui in Flutter 3.47, which that package
+// requires: the old library stays while Flutter 3.24 is supported.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 
 /// The demo colours, shared with the other COMAPPS package demos.

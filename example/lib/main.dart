@@ -4,6 +4,9 @@ import 'package:eid_nfc_example/src/widgets/apdu_console.dart';
 import 'package:eid_nfc_example/src/widgets/nfc_mark.dart';
 import 'package:eid_nfc_example/src/widgets/panels.dart';
 import 'package:flutter/foundation.dart';
+// Material moved to package:material_ui in Flutter 3.47, which that package
+// requires: the old library stays while Flutter 3.24 is supported.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 
 // A browser has no NFC: there, the simulated document comes first.

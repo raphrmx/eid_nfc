@@ -3,6 +3,9 @@ import 'dart:isolate';
 import 'package:eid_icao/mrz_scanner.dart';
 import 'package:eid_nfc_example/src/palette.dart';
 import 'package:flutter/foundation.dart';
+// Material moved to package:material_ui in Flutter 3.47, which that package
+// requires: the old library stays while Flutter 3.24 is supported.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'package:universal_barcode_scanner/universal_barcode_scanner.dart';
 

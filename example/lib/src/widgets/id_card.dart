@@ -4,6 +4,9 @@ import 'dart:typed_data';
 import 'package:eid_icao/eid_icao.dart';
 import 'package:eid_nfc_example/src/format.dart';
 import 'package:eid_nfc_example/src/palette.dart';
+// Material moved to package:material_ui in Flutter 3.47, which that package
+// requires: the old library stays while Flutter 3.24 is supported.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 
 /// The ratio of an ID-1 card, 85.60 by 53.98 mm.
