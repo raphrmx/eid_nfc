@@ -309,6 +309,10 @@ final class FlutterNfcKitDriver implements NfcDriver {
       tag = await FlutterNfcKit.poll(
         timeout: timeout,
         iosAlertMessage: iosMessage,
+        // flutter_nfc_kit 3.7.1 deprecates this for `checkNDEF`, which also
+        // skips the NDEF check on iOS and does not exist before 3.7.1. Kept so
+        // that every version this package allows behaves the same.
+        // ignore: deprecated_member_use
         androidCheckNDEF: false,
         androidReaderModeFlags: _skipNdefCheck,
         readIso15693: false,
